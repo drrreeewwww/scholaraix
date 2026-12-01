@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use a shared Scholar X shell and reusable product-preview, pricing and FAQ components across file-based content routes to keep navigation and presentation consistent.
+- Keep package definitions and purchase rules in a browser-safe shared module with concrete tests so selection, checkout and advertised pricing agree.
+- Registration, login and checkout are frontend entry points only until services are connected; clearly show unavailable status and never claim to save accounts or process payments.
+- Render the supplied terms from a preserved source-text module so formatting does not rewrite legal wording; distinguish draft privacy details from verified hosting disclosures.
